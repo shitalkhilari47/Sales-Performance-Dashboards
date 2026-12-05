@@ -12,7 +12,7 @@ Tools Used
  Data Visualization
  
 Project Objectives
- Analyze sales performance. 
+ Analyze sales performance
  Identify top-performing products.
  Understand sales trends.
  Generate meaningful business insights.
